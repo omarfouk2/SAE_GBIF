@@ -1,0 +1,17 @@
+# Exclude large GBIF CSV (local data folder)
+/SAE_GBIF/data/oiseaux_grand-est_2018-2022_GBIF.csv
+
+# Virtual environment
+.venv/
+SAE_GBIF/.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+*.csv
